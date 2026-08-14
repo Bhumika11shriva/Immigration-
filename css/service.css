@@ -1,0 +1,578 @@
+/* =====================================================
+   GLOBALVISA SERVICES PAGE
+   RED / BLACK / WHITE
+===================================================== */
+
+
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #111111;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.services-hero {
+    height: 312px;
+    position: relative;
+    overflow: hidden;
+    background: #090a0c;
+}
+
+
+.services-hero-bg {
+    position: absolute;
+    inset: 0;
+
+    background: url("../images/services-hero.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.services-hero-content {
+    position: relative;
+    z-index: 2;
+
+    height: 100%;
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+}
+
+.services-hero-text {
+    width: 420px;
+    color: white;
+}
+
+.hero-label {
+    color: #e62b2b;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+.services-hero h1 {
+    font-size: 44px;
+    line-height: 1.12;
+
+    margin-bottom: 17px;
+
+    font-weight: 800;
+}
+
+.services-hero h1 span {
+    display: block;
+    color: #df2929;
+}
+
+.services-hero p {
+    color: #eeeeee;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+
+    max-width: 390px;
+}
+
+
+/* =====================================================
+   SECTION HEADING
+===================================================== */
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: #df2929;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 9px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+.heading-line {
+    width: 72px;
+    height: 2px;
+
+    background: #e32929;
+
+    margin: 10px auto 0;
+}
+
+
+/* =====================================================
+   COUNTRIES
+===================================================== */
+
+.countries-section {
+    padding: 28px 0 32px;
+
+    background: #ffffff;
+}
+
+.country-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px 16px;
+}
+
+.country-card {
+    background: #ffffff;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 3px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+.country-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.country-image {
+    height: 130px;
+
+    overflow: hidden;
+}
+
+.country-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.country-card:hover .country-image img {
+    transform: scale(1.05);
+}
+
+.country-content {
+    padding: 14px 16px 16px;
+}
+
+.country-content h3 {
+    font-size: 17px;
+
+    font-weight: 800;
+
+    margin-bottom: 9px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+.flag {
+    font-size: 20px;
+}
+
+.country-content p {
+    font-size: 12px;
+
+    color: #333333;
+
+    line-height: 1.65;
+
+    min-height: 40px;
+
+    margin-bottom: 10px;
+}
+
+.country-content a {
+    color: #e12626;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.country-content a:hover {
+    color: #000000;
+}
+
+
+/* =====================================================
+   PROCESS
+===================================================== */
+
+.process-section {
+    padding: 24px 0 30px;
+
+    background: #ffffff;
+}
+
+.process-section .section-heading {
+    margin-bottom: 25px;
+}
+
+.process-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+.process-card {
+    min-height: 115px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4e4e4;
+
+    border-radius: 3px;
+
+    padding: 13px 14px;
+
+    position: relative;
+
+    box-shadow:
+        0 2px 7px rgba(0, 0, 0, 0.07);
+
+    transition: 0.3s;
+}
+
+.process-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.11);
+}
+
+.process-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+}
+
+.process-number {
+    color: #df2929;
+
+    font-size: 13px;
+
+    font-weight: 800;
+}
+
+.process-icon {
+    width: 54px;
+    height: 54px;
+
+    border-radius: 50%;
+
+    background: #e32929;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+
+    margin-top: -18px;
+}
+
+.process-card h3 {
+    font-size: 15px;
+
+    font-weight: 800;
+
+    margin-top: -1px;
+
+    margin-bottom: 5px;
+}
+
+.process-card p {
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    color: #333333;
+
+    max-width: 210px;
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.services-cta {
+    padding: 0 0 0;
+
+    background: #ffffff;
+}
+
+.cta-box {
+    min-height: 108px;
+
+    background:
+        linear-gradient(
+            110deg,
+            #101112,
+            #08090a
+        );
+
+    border-left: 4px solid #e12626;
+
+    border-radius: 2px;
+
+    padding: 22px 38px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    color: white;
+}
+
+.cta-content h2 {
+    font-size: 23px;
+
+    margin-bottom: 8px;
+
+    font-weight: 800;
+}
+
+.cta-content p {
+    color: #dddddd;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+.cta-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #e32929;
+
+    color: white;
+
+    padding: 13px 25px;
+
+    min-width: 205px;
+
+    justify-content: center;
+
+    border-radius: 3px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: #b91d1d;
+
+    transform: translateY(-2px);
+}
+
+.cta-button span {
+    font-size: 18px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .country-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .services-hero {
+        height: 350px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .services-hero {
+        height: 500px;
+    }
+
+    .services-hero-bg {
+        background:
+            linear-gradient(
+                rgba(0, 0, 0, 0.72),
+                rgba(0, 0, 0, 0.82)
+            ),
+            url("../images/services-hero.png");
+
+        background-position: center;
+    }
+
+    .services-hero-text {
+        width: 100%;
+    }
+
+    .services-hero h1 {
+        font-size: 38px;
+    }
+
+    .country-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-box {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 25px;
+    }
+
+    .cta-button {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .services-hero h1 {
+        font-size: 33px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .country-image {
+        height: 180px;
+    }
+
+}
+/* =====================================================
+   DARK MODE (Services Page)
+===================================================== */
+
+[data-theme="dark"] body {
+    background: #101113;
+    color: #ececec;
+}
+
+[data-theme="dark"] .countries-section,
+[data-theme="dark"] .process-section,
+[data-theme="dark"] .services-cta {
+    background: #101113;
+}
+
+[data-theme="dark"] .country-card,
+[data-theme="dark"] .process-card {
+    background: #17181a;
+    border-color: #2a2b2d;
+}
+
+[data-theme="dark"] .country-content p,
+[data-theme="dark"] .process-card p {
+    color: #aaaaaa;
+}
+
+[data-theme="dark"] .country-content a:hover {
+    color: #ffffff;
+}
